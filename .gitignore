@@ -33,6 +33,7 @@ hs_err_pid*
 *.log
 
 # Frontend (Node / Vite / React / Playwright)
+*.tsbuildinfo
 frontend/node_modules/
 frontend/dist/
 frontend/.vite/
