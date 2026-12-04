@@ -2,9 +2,9 @@
 
 **Vehicle Ownership, Compliance & Fleet Command Centre — Web & Windows Desktop (Vice City Edition)**
 
-GarageOS is a full-stack automotive ownership and fleet management platform built over **a month of active engineering** for individual Indian vehicle owners, shared households, and small-to-mid-size fleet operators. It combines a **Java 21 + Spring Boot 3 Modular Monolith**, **PostgreSQL 16** with Flyway migrations, **S3-compatible private document storage**, a **React 19 + TypeScript + Three.js** responsive web interface, and a **Tauri 2 Windows desktop application (`.exe`)**.
+GarageOS is a full-stack automotive ownership and fleet management platform for individual Indian vehicle owners, shared households, and small-to-mid-size fleet operators. It combines a **Java 21 + Spring Boot 3 Modular Monolith**, **PostgreSQL 16** with Flyway migrations, **S3-compatible private document storage**, a **React 19 + TypeScript + Three.js** responsive web interface, and a **Tauri 2 Windows desktop application (`.exe`)**.
 
-> **Project Status & Timeline:** Built across **1 month** as a full-stack portfolio systems project and **still under active development**. Core multi-account RBAC, vehicle lifecycle, analytics, exports, document storage, authentication, Docker deployment, and the Windows `.exe` desktop client are implemented and runnable locally. Configurable external integrations (MSG91 SMS OTP, external AI LLM completions, external valuation feeds, and OEM `.glb` 3D assets) use clean gateway abstractions with safe local/heuristic fallbacks documented below.
+> **Project Status:** GarageOS is an independently developed full-stack portfolio project and remains under active development. Core multi-account RBAC, vehicle lifecycle, analytics, exports, document storage, authentication, Docker deployment, and the Windows desktop client are part of the project. Configurable external integrations (MSG91 SMS OTP, external AI LLM completions, external valuation feeds, and OEM `.glb` 3D assets) use gateway abstractions with local or heuristic fallbacks where documented below.
 
 ---
 
@@ -28,9 +28,9 @@ GarageOS is a full-stack automotive ownership and fleet management platform buil
 
 ---
 
-## Development Progress & Step-by-Step Build Summary
+## Implementation Overview
 
-Every phase implemented across the month in this repository:
+The repository is organised around the following implementation areas:
 
 1. **Core Modular Monolith & Baseline Database (`V1` Migration):**
    - Scaffolded Spring Boot `3.4.2` + **Spring Modulith `1.3.2`** across clean bounded modules (`identity`, `garage`, `fuel`, `maintenance`, `compliance`, `expenses`, `documents`, `reminders`, `analytics`, `shared`), backed by PostgreSQL 16 (`V1__baseline_schema.sql`), `ShedLock` daily reminder scanning (`ReminderScannerJob`), and `event_publication` outbox tables.
