@@ -1,0 +1,16 @@
+{
+  "name": "GarageOS",
+  "short_name": "GarageOS",
+  "description": "Vehicle Ownership, Compliance & Fleet Management OS",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#10b981",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
