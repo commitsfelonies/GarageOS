@@ -1,5 +1,7 @@
 name: garageos
 
+# LOCAL DEVELOPMENT STACK ONLY. Use docker-compose.prod.yml for production;
+# it requires explicit credentials and secure production settings.
 services:
   postgres:
     image: postgres:16-alpine
